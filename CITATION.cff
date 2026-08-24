@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use lvgl-preview in research or teaching, please cite this project."
+title: "lvgl-preview"
+type: software
+version: 0.1.0
+date-released: 2026-08-24
+license: MIT
+abstract: "A portable Agent Skill for reversible desktop previews of native LVGL embedded UIs."

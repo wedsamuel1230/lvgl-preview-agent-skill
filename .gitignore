@@ -1,0 +1,23 @@
+# Runtime preview state and native build output
+.lvgl-preview/
+build/
+bin/
+cmake-build-*/
+
+# Local agent/editor state
+.claude/
+.cursor/
+.gemini/
+.agents/
+.DS_Store
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs and archives
+*.log
+*.zip

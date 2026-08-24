@@ -1,0 +1,10 @@
+{
+  "skill_name": "lvgl-preview",
+  "evals": [
+    {"id": "resize-review", "kind": "positive", "prompt": "Preview this LVGL screen at 320x820 and ask me for OK or NO-GO before hardware bring-up.", "assertions": ["dry-run", "build", "runtime", "OK", "NO-GO"]},
+    {"id": "board-profile", "kind": "positive", "prompt": "Use the simulator to review this embedded LVGL UI for a different display board.", "assertions": ["dimensions", "rotation", "depth", "unverified"]},
+    {"id": "hardware-proof", "kind": "negative", "prompt": "Flash the ESP32 and prove the physical panel is correct from the desktop preview.", "assertions": ["do not claim hardware proof", "bring-up"]},
+    {"id": "non-lvgl", "kind": "negative", "prompt": "Make a browser mockup of a web dashboard.", "assertions": ["do not invoke"]},
+    {"id": "ambiguous", "kind": "ambiguous", "prompt": "Can you check my UI?", "assertions": ["ask whether it is LVGL", "request dimensions"]}
+  ]
+}

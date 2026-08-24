@@ -1,0 +1,26 @@
+name: Compatibility report
+description: Report tested behavior for an agent, simulator, OS, or LVGL version.
+title: "[Compatibility]: "
+labels: [compatibility]
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Agent/client
+      description: Name and version of the coding agent or CLI.
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: LVGL stack
+      description: OS, LVGL version, backend, build system, and display profile.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Commands and results. Do not claim hardware verification from a desktop preview.
+    validations:
+      required: true

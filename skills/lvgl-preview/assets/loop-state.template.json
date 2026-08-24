@@ -1,0 +1,7 @@
+{
+  "goal": "Preview an LVGL UI at a specified native display profile and obtain explicit user approval without claiming hardware parity.",
+  "display": {"width": null, "height": null, "rotation": null, "color_depth": null},
+  "gates": ["project detected", "dry run reviewed", "build passed", "runtime stayed alive", "explicit OK or NO-GO recorded"],
+  "hardware_verified": false,
+  "rollback": "Restore the backup files recorded in .lvgl-preview/state.json on NO-GO or failed build/runtime."
+}

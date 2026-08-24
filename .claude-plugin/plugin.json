@@ -1,0 +1,5 @@
+{
+  "name": "lvgl-preview",
+  "description": "Portable LVGL desktop preview skill with a reversible native SDL workflow.",
+  "version": "0.1.0"
+}

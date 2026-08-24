@@ -1,0 +1,1 @@
+#define LV_COLOR_DEPTH 16
