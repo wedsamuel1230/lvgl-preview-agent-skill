@@ -39,8 +39,8 @@ done
 case "$agent" in generic|codex|claude|copilot|cursor|gemini) ;; *) echo "ERROR unsupported agent: $agent" >&2; exit 2 ;; esac
 case "$scope" in user|project) ;; *) echo "ERROR unsupported scope: $scope" >&2; exit 2 ;; esac
 
-script_dir="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
-repo_root="$(CDPATH= cd -- "$script_dir/.." && pwd -P)"
+script_dir="$(CDPATH="" cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+repo_root="$(CDPATH="" cd -- "$script_dir/.." && pwd -P)"
 skill_source="$repo_root/skills/lvgl-preview"
 [[ -f "$skill_source/SKILL.md" ]] || { echo "ERROR canonical skill not found: $skill_source" >&2; exit 1; }
 
@@ -75,7 +75,7 @@ if ((dry_run)); then
 fi
 
 mkdir -p "$target_dir"
-target_dir="$(CDPATH= cd -- "$target_dir" && pwd -P)"
+target_dir="$(CDPATH="" cd -- "$target_dir" && pwd -P)"
 destination="$target_dir/lvgl-preview"
 if [[ -e "$destination" && ! -f "$destination/.lvgl-preview-skill.json" ]]; then
   if (( ! force )); then

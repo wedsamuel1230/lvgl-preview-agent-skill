@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-script_dir="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
-repo_root="$(CDPATH= cd -- "$script_dir/.." && pwd -P)"
+script_dir="$(CDPATH="" cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+repo_root="$(CDPATH="" cd -- "$script_dir/.." && pwd -P)"
 python3 "$repo_root/skills/lvgl-preview/scripts/validate_skill.py" --root "$repo_root"
 python3 -m unittest discover -s "$repo_root/tests" -p 'test_*.py' -v
 if command -v shellcheck >/dev/null 2>&1; then

@@ -24,7 +24,7 @@ while (($#)); do
   esac
 done
 [[ -n "$target_dir" ]] || { echo "ERROR HOME is not set; pass --target-dir" >&2; exit 1; }
-if [[ -e "$target_dir" ]]; then target_dir="$(CDPATH= cd -- "$target_dir" && pwd -P)"; fi
+if [[ -e "$target_dir" ]]; then target_dir="$(CDPATH="" cd -- "$target_dir" && pwd -P)"; fi
 destination="$target_dir/lvgl-preview"
 [[ -e "$destination" ]] || { echo "Nothing to remove: $destination"; exit 0; }
 [[ -f "$destination/.lvgl-preview-skill.json" ]] || { echo "ERROR refusing to remove an unmanaged directory: $destination" >&2; exit 1; }
